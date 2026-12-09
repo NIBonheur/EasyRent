@@ -2,3 +2,4 @@ bin/
 *.class
 images/
 .vscode/
+Lib/mysql-connector-j-8.4.0/
